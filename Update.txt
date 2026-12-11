@@ -1,0 +1,124 @@
+CAR MECHANIC MASTERS 1.1 - FULL FEATURE LIST
+
+Press F8 to open the panel. Keys 1-9 switch tabs. ESC closes it. Almost everything is one click. The few things that need steps are spelled out below so there is no confusion.
+
+SPAWN - get any car you want, instantly
+- Every car in the game with pictures. Search it, filter by Game / DLC / Workshop, favourites and recents included.
+- Pick a Preset (NEW / SHOWCAR / PROJECT / ROLLING), pick a Place (entrance, either lift, dyno, paint shop, test path, car wash), pick a colour.
+- SPAWN drops the car in. SPAWN + BUILD builds the car for you. SPAWN + BUILD + MAX builds it fully maxed.
+- DLC BYPASS chip: that part spawns without you owning the DLC. Important - it is visual only. It does not buy or unlock the DLC in the game's systems.
+
+PARTS - every part in the game
+- Searchable catalogue with prices and how many you already own.
+- Click a part, then buy it, buy the tuned version, or set the quantity. Wheel and tyre fitment helpers are in here too.
+
+ENGINE - engine swaps that actually stick
+- Only shows engines that fit the car you are looking at. No more scrolling through 200 engines that do not work. Each row shows roughly what power you will get.
+- BUILD THIS ENGINE IN THE CAR - the main button. It backs up your current engine bay, builds the new engine in, checks the parts actually went in (including a readable gearbox), and restores the old setup if anything fails. How to use it: look at the car, pick an engine, press build, done. The build finishes in the background - watch live.log, it says when it lands.
+- MAX THIS ENGINE puts all performance parts on. REBUILD STOCK ENGINE puts the stock one back. BUY AFTERMARKET PARTS just buys the bits.
+- Transmission presets (STOCK / SPORT / DRAG / TOP SPEED) scale your original ratios. Tip: open the game's own tune window first if you want exact values.
+- ECU slider 0 to 3. The stages stack on top of each other. Presets: ECO / STREET / DRAG / FASTEST / RESET ALL.
+- WRITE ENGINE INTO CONFIG - do not skip this. Building the engine lets you hear and drive it, but the swap only becomes permanent when you write it into the car's config files. Order matters: build first, then write. It backs up before writing, and RESTORE STOCK CONFIG undoes it.
+
+STANCE - fitment, stance, ride height
+- Sliders for rim size, tyre width and profile, ET offset, camber, toe, tyre width multiplier, and front and rear ride height. Click the number box next to a slider to type an exact value.
+- Everything applies live in the garage and saves per car. The height sliders move the actual car body.
+- APPLY FITMENT is safe to spam. Same result every click, it will not slowly wreck your wheels.
+- RESET RIDE HEIGHT TO STOCK - use this if a car ever spawns sitting jacked-up. It restores the true stock suspension heights from the car's config file and saves them.
+
+WHEELS - rims, tyres, chrome, slam
+- The page scrolls. 430 rims and the tyres, prices shown, owned ones first so your stuff is easy to find. CLEAN ONLY filter for tyres.
+- Rim colour picker plus presets. Colour paints the whole wheel.
+- CHROME THE WHEELS - the only chrome button. Click it and the whole wheel goes chrome. Click again and it is identical chrome. RESTORE RIM MATERIALS puts the stock finish back.
+- AUTO SLAM - fits 19s if they fit, 18s if 19s do not, otherwise the biggest that fits that car. Then it cleans up the fender gap front and rear, with the tyre staying inside the fender. Click it twice - the second click should look identical.
+- AUTO BEST fits the biggest sensible setup using wheels you already own.
+- FIT SELECTED: first click shows the price, second click buys and fits. Turn AUTO APPLY on and it does it in one click.
+- TYRE and CALIPER colours: swatches, plus CUSTOM strips (drag the mini rainbow strip, press CUSTOM) for any colour you want. Tyre colour is the actual colour now, not a tint through the tread. Caliper colour only changes calipers - never the whole wheel.
+- GLOW (calipers): toggle it next to the caliper colours, then use the Glow strength slider (x1.2 to x5.4) to make them stand out. RESTORE removes the glow too.
+- OE RIM COLORS sub-tab at the top: the manufacturer colour database (34,618 colours, works offline). Pick RIMS, TYRES or CALIPERS as the target, search/filter/browse makes, click a colour to paint that part.
+
+PAINT - colours, finishes, tint, plates
+- Colour picker previews live on the car you are looking at. Saturation and Brightness sliders under the strip give exact control. Finishes: Gloss, Matt, Solid, Metallic, Pearl, Chrome, Chameleon, Matt Chameleon, Custom.
+- SAVE TO CAR bakes it into the car (backs up first). CANCEL goes back to factory paint. RANDOM COLOUR if you cannot decide. PICK UP THE CAR'S CURRENT PAINT grabs what is on there now.
+- Window tint - read this, it is backwards: 0 percent is blackout, 100 percent is crystal clear. Blue and smoke presets included.
+- License plate: type your text, then FRONT or REAR applies it. The box pre-fills with what is already on the car. JOKE PLATE loads a random one.
+- Rust slider (1.00 is clean) and REMOVE RUST. Livery canvas (fill, stripes, import your own PNG, plus export), dashboard dial face swaps, and garage look cycling are all in here too.
+- RAINBOW button: cycles the car through colours live, and keeps cycling with the panel closed. Turn it off and your previous shade comes back. White/black swatches no longer break the hue drag - dragging restores vividness automatically.
+- OE COLORS sub-tab at the top right: the manufacturer colour database. Search by name/make/type, BROWSE MAKES for the full manufacturer list, sort by name/make/type/brightness. Click a colour and it paints live with the right finish (Metal Flake and semigloss use tuned Custom finishes, Matte uses Matt, Pearl uses Pearl). SAVE TO CAR to keep it. Works fully offline - the database ships with the mod.
+
+AFTERMARKET - tuned parts
+- TK-style tuned parts list with prices. Install and remove, tuned variants included.
+
+TRAINER - 55 cheats, all one click
+- ECONOMY: money/scrap add/set/max, freeze money, multipliers, free shopping, dupe-buy (shop buys only), barn maps, car sale and job payout multipliers.
+- PROGRESSION: XP, set level, skill points, XP multiplier, freeze points, respec, unlock all skills.
+- CAR: condition and quality percent, repair, un-examine, max frame, all fluids, set quality.
+- WORKSHOP: instant wheel balance, brake lathe, battery charge, tyre changer. No more grinding minigames.
+- PLAYER: walk speed, fly mode (close the panel to fly), FOV, game speed, teleports (dropdown, lifts listed first by name, then places).
+- SANDBOX: max drag bet, unlock all achievements, skip tutorial, hardcore no-oil damage, junkyard idle reroll.
+- SAFE MODE disarms everything in one click. Ctrl+F8 is panic mode: everything off plus panel closes. You can also save and load cheat profiles, toggle the HUD, and put your own hotkey on any cheat with SET KEY. Binding keys works properly now - while capturing, the panel will not switch tabs or close on you, and ESC cancels.
+
+JOBS - orders plus full AUTOFARM
+- PRE-FLIGHT shows a checklist of what the active order needs.
+- BUY FOR JOB buys the missing parts. REPAIR FOR JOB maxes the whole car.
+- REPAIR + AUTO-COMPLETE does it all: buys missing parts, repairs and maxes, auto-tunes, hands in. It hands in through the game's own order tab on purpose - skipping that black-screens the game.
+- AUTOFARM is fully hands-off once started: it opens the order, tunes the car to what the customer asked (if your tune falls outside what they will accept, it refuses instead of blowing the job), finishes, and moves to the next. NONSTOP keeps generating orders when there are none. TOP PAYING finds the best-paying order. GEN +5 ORDERS tops you up.
+- TASKS, HISTORY and OFFERS modes. Finished job history is saved and you can review it.
+
+CARS - your cars, real names
+- Every car under its real display name, not the raw file name, with tags.
+- Parking to garage loading with the swap handled for you. The destination is auto-detected, you do not have to think about which spot opens up.
+- AUCTION helpers: plus 10 cars, cap the AI bidding, inspect to 5 stars, WIN NOW. SALON: load a car by ID and submit it.
+
+WAREHOUSE - everything you own, one list
+- Inventory plus all warehouses in one searchable list.
+- Move parts between places (adds to the destination first, removes from the source second, then saves, so nothing can vanish), rename plates, sell (verified), scrap, repair.
+- Bulk move with a preview, SELECT ALL SHOWN, MOVE ALL.
+
+KITS - shopping lists for a build
+- How to use it: look at the car, scan it, and it lists every missing part. Owned counts your inventory and every warehouse, so it will not make you rebuy parts you already own somewhere.
+- BUY ALL MISSING buys the lot. Save kits and reload them later.
+
+SAVE - edit your save live, autostart into it
+- Save files listed with friendly names, sizes and dates, plus a content preview.
+- Edit money, scrap, XP, level, skill points, scrap values and profile name live. No file editing needed. Difficulty chips included (Expert is left untouched). Skills plus buttons unlock the next level and show MAX at the cap.
+- STARTUP LOAD: OFF, LOAD LAST, or LOAD SELECTED. Arm it and the game boots straight into that save through the game's own profile path. It reads the slot number from the filename, not the display name.
+
+EDITOR - configs, skills, dyno, deep tools
+- Config editor: every config file section with plain-English labels (the raw key underneath), key search, write-back with backup plus a guard so it will not overwrite a file that changed under you.
+- Skills list with plus 1 buttons. Next locked level, MAX at the cap.
+- Garage tools: place chips, travel buttons, rust slider, plate text, garage-look cycle, auction and traffic helpers, autopilot dash.
+- Dyno runner: INSTANT is the one you want. It calculates the numbers from the game's own stock versus current engine data and writes them to the results window plus a CSV file. No roller run. FULL SESSION runs the rollers if you actually want to watch.
+- Function watcher: type any Type.Method and it logs calls to it, throttled, with presets. It is a debugging tool.
+- State watcher, component inspector, log export, painter texture export, CarEditor probe.
+- Workshop downloader: grabs public workshop items through Steam's CDN. Works even on non-Steam and Xbox installs where the workshop normally does not exist.
+
+TOOLS
+- DEV: console (run any class and method with no arguments), watcher, workshop downloader, inspector, CarEditor.
+- MEDIA: screenshot gallery, radio folder and music list.
+
+SETTINGS
+- UI theme: accent colours, rainbow mode, opacity, scale steppers, live-paint rate. RESET UI if you break the layout.
+- Keybind editor: type a key or press SET KEY and hit the key you want. Saved keys apply right away. The editor warns on conflicts. Typing in search boxes anywhere in the panel is safe now - digits will not switch tabs while you type.
+- LOGGING AND DEV TOOLS, VERBOSE LOGS: leave it OFF unless you are debugging. Off means the MelonLoader console stays silent (TK spam is filtered out either way) and everything goes to the mod's own file log, which always records. Turn it on only when someone asks you for debug logs.
+- Config file locations, OPEN MOD FOLDER, credits.
+
+DRIVE - driving, racing, autopilot, vehicle mods
+- DRIVE MODE: one button, you are seated and the engine is running. Garage-like scenes use arcade driving. Tracks and the strip use the game's real physics and camera. E or ESC exits back to the garage. V is chase cam. M is manual shift (Shift up, Ctrl down). Custom HUD gauges (RPM and speed) run off the drive model.
+- RACE, DRAG: championship probe, inspect opponents, pin the opponent mini-GUI. SET PRIZE MAX sets your payout up to 999,999,999 (note the game hard-caps your balance at 900,000,000 regardless). MAX BET goes all-in with your actual balance. Win and you are paid your amount. Lose and you lose your stake.
+- RACE, TRACK:
+  - AUTOPILOT DASH drives the car down the track itself. Speed slider 10 to 120 m/s applies live while it is driving.
+  - STABILIZE: hold W yourself and this counter-steers so torque does not twist you sideways. It also works under autopilot. If the car keeps veering, this is the button.
+  - Grip times 1.5 and reset, brake-bias steppers, ABS toggle, traffic density.
+  - VEHICLE MODIFIERS: HP, torque, top speed and acceleration multipliers. Two rules so there is no confusion. One: they are absolute from stock. HP times 3 means times 3 of stock, clicking twice will not stack it into the moon. Two: always hit the reset when you are done, or your car stays modded. A sensor readout plus a proper top-speed calculation in the log lets you verify it is working.
+- GARAGE and FREEROAM: drive mode, places, travel, dyno shortcuts.
+
+LOOT
+- Junkyard reroll plus toggles, crate picker, flipper (scan a car, max it, sell it), photo spots.
+
+GOOD TO KNOW BEFORE YOU START
+- Boot: intro, splash and save screens are skipped so you get in fast. Load times get a temporary speed boost. Your armed STARTUP LOAD profile, if set, loads automatically.
+- TK Aftermarket note: TK's replacement processing is kept inert while cars build in the garage and strip. This stops the native crashes there. Trade-off: TK visuals do not appear on garage and strip builds. Everything else is normal.
+- Logs: everything goes to Mods/CarMechanicMasters/logs/live.log, rotating at 4 MB. The MelonLoader console stays silent unless VERBOSE LOGS is on.
+- No unlocks, no paywalls: every feature above is available immediately. Nothing is gated behind money, jobs, or progression.
+- OE colour database credit: OEMColorDB (CC BY 4.0), https://forza-color-repo.vercel.app
